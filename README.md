@@ -1,10 +1,11 @@
-<div>
+
+# Welcome to my GitHub profile
+
+<div align="center">
 
   ![Snake animation](https://github.com/LuisPotrich/LuisPotrich/blob/output/github-contribution-grid-snake.svg)
 
 </div>
-
-# Welcome to my GitHub profile
 
 Always learning, building and exploring new technologies. This profile is a living collection of my projects, experiments and technical journey — always a work in progress.
 
