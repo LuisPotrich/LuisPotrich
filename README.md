@@ -46,21 +46,35 @@ A selection of projects developed throughout my academic, professional and perso
 
 
 ## Software Development and Technical Challenges
-
 The following repositories showcase solutions developed for technical assessments proposed by companies, demonstrating practical programming, algorithmic thinking and problem-solving skills.
 | Company | Description |
 | --- | --- |
-| [Stealth AG](https://github.com/LuisPotrich/Stealth_ag) | Image processing challenge involving pixel-based object detection, classification and counting of celestial objects using Python and Jupyter Notebook, accompanied by a detailed technical report. |
+| [Stealth&nbsp;AG](https://github.com/LuisPotrich/Stealth_ag) | Image processing challenge involving pixel-based object detection, classification and counting of celestial objects using Python and Jupyter Notebook, accompanied by a detailed technical report. |
 | [Quartix](https://github.com/LuisPotrich/Quartix) | Python programming challenges covering algorithmic problem-solving, data structures, string manipulation, mathematical operations and logical reasoning using Jupyter Notebook. |
+
+
 
 ## Academic Projects
 
-The following repositories contain projects, programming exercises and simulations developed during my university studies.
+A collection of academic projects, programming exercises and simulations developed throughout my [undergraduate](#bachelors-degree-in-electrical-engineering) and [postgraduate](#masters-degree) studies.
+
+### Bachelor's Degree in Electrical Engineering
+
+The following projects were developed during my undergraduate studies, covering artificial intelligence, electrical machines and control systems.
+
 | Subject | Description |
 | --- | --- |
-| [Artificial Intelligence](https://github.com/LuisPotrich/Inteligencia_Artificial) | Academic Python exercises exploring artificial intelligence, genetic algorithms and experiments with the Iris and Wine datasets. |
-| [Electrical Machines](https://github.com/LuisPotrich/Maquias_Eletricas) | Academic coursework focused on the analysis of electrical machines using MATLAB 2019. |
-| [Control Systems II](https://github.com/LuisPotrich/Controle_2) | Academic projects involving control system design, dynamic system modelling, frequency response analysis and state-space control using Scilab and Xcos. |
+| [Artificial&nbsp;Intelligence](https://github.com/LuisPotrich/Inteligencia_Artificial) | Academic Python exercises exploring artificial intelligence, genetic algorithms and experiments with the Iris and Wine datasets. |
+| [Electrical&nbsp;Machines](https://github.com/LuisPotrich/Maquias_Eletricas) | Academic coursework focused on the analysis of electrical machines using MATLAB 2019. |
+| [Control&nbsp;Systems&nbsp;II](https://github.com/LuisPotrich/Controle_2) | Academic projects involving control system design, dynamic system modelling, frequency response analysis and state-space control using Scilab and Xcos. |
+
+### Master's Degree
+
+The following projects were developed during my postgraduate studies, focusing on advanced engineering concepts, computational methods and scientific research.
+
+| Subject | Description |
+| --- | --- |
+
 
 <!--
 ## Engineering and Scientific Computing
