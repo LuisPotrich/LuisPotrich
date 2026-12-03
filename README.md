@@ -7,7 +7,7 @@
 
 </div>
 
-Always learning, building and exploring new technologies. This profile is a living collection of my projects, experiments and technical journey — always a work in progress.
+Always learning, building and exploring new technologies. This profile is a living collection of my projects, experiments and technical journey - always a work in progress.
 
 <div align="center">
   <img height="200em" src="https://github.com/LuisPotrich/LuisPotrich/blob/main/on_workgif.gif"/>
