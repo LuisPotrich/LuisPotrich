@@ -120,7 +120,7 @@ The following section was created by the gorgeous <a href="https://github.com/ra
  <img align="center" alt="Luis-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
  <img align="center" alt="Luis-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
  <img align="center" alt="Luis-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
- <img align="right" alt="Luis-yoda" height="200" width="200" src="https://cdn.discordapp.com/attachments/768822390829744158/872651669039636540/download20210803222227.png">
+ <img align="right" alt="Luis-Pic" height="200" width="200" src="https://cdn.discordapp.com/attachments/768822390829744158/872651669039636540/download20210803222227.png">
 </div>
 
 ##
